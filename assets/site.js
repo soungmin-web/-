@@ -12,7 +12,7 @@ const SITE = {
   blog: "https://blog.naver.com/hongtax62",
   blogId: "hongtax62",
   // 카카오톡 채널 주소 (예: https://pf.kakao.com/_xxxxxx). 비워두면 '채널 검색 안내'가 표시됩니다.
-  kakao: "",
+  kakao: "https://pf.kakao.com/_KURxnX",
 };
 
 const NAV = [
