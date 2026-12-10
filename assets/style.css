@@ -296,3 +296,37 @@ form.card .btn{width:100%}
   .float-sns a{width:52px; height:52px}
   .float-sns svg{width:25px; height:25px}
 }
+
+/* ---------- 세무사 소개 (개편안) ---------- */
+.member2{display:grid; grid-template-columns:.8fr 1.2fr; gap:72px; align-items:start}
+.member2 .portrait{position:sticky; top:120px}
+.member2 .profile h2{font-size:clamp(32px,4vw,46px)}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin:0; padding:0; list-style:none}
+.chips li{background:var(--badge); color:var(--ink); border:1px solid var(--line); border-radius:999px; padding:5px 14px; font-size:14.5px; font-weight:500}
+.profile dd .check{list-style:none; padding:0; margin:0; display:grid; gap:8px}
+.profile dd .check li{position:relative; padding-left:20px; color:var(--text)}
+.profile dd .check li::before{content:""; position:absolute; left:0; top:.72em; width:8px; height:2px; background:var(--gold)}
+.career{list-style:none; margin:0; padding:0 0 0 18px; border-left:2px solid var(--line); display:grid; gap:12px}
+.career li{position:relative; color:var(--text)}
+.career li::before{content:""; position:absolute; left:-24px; top:.62em; width:10px; height:10px; border-radius:50%; background:var(--gold); border:2px solid var(--ivory)}
+.profile dl .contact-grid2{display:grid; grid-template-columns:64px 1fr; gap:6px 14px; margin:0; padding:0; border:0}
+.contact-grid2 small{color:var(--sand); font-weight:600; letter-spacing:.04em}
+.contact-grid2 span,.contact-grid2 a{color:var(--text)}
+.contact-grid2 a:hover{color:var(--gold-deep)}
+.todo{background:#FFF3CD; color:#7A5B00; padding:1px 8px; border-radius:6px; font-size:.92em}
+.intro-screen{min-height:78vh; display:flex; align-items:center; background:var(--tint); padding:100px 0}
+.intro-screen .wrap{max-width:860px; text-align:center}
+.intro-screen .quote{font-family:var(--serif); font-size:clamp(28px,4.2vw,46px); line-height:1.45; color:var(--deep); font-weight:700; margin:22px 0 34px}
+.intro-screen .quote em{font-style:normal; color:var(--gold-deep)}
+.intro-screen h2{margin:0 0 30px}
+.intro-screen .rule{margin:0 auto 18px}
+.intro-screen .prose{text-align:left; color:var(--text); font-size:17px}
+.intro-screen .prose p{margin:0 0 18px}
+.intro-screen .sign{margin-top:34px; text-align:right; font-family:var(--serif); color:var(--deep)}
+.intro-screen .sign b{font-size:20px}
+@media (max-width:900px){.member2{grid-template-columns:1fr; gap:40px}.member2 .portrait{position:relative; top:0}}
+.intro-screen{min-height:0}
+.intro-screen .intro-title{font-size:clamp(30px,4.4vw,48px); font-weight:800; margin:6px 0 44px}
+.intro-screen .prose .hello{font-family:var(--serif); font-size:20px; font-weight:600; color:var(--deep); line-height:1.8}
+.intro-screen .prose h3{font-size:clamp(20px,2.4vw,25px); font-weight:800; color:var(--deep); margin:48px 0 16px; padding-left:14px; border-left:3px solid var(--gold)}
+.intro-screen .prose p{line-height:1.95}
