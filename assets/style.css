@@ -335,3 +335,38 @@ form.card .btn{width:100%}
 .intro-screen{padding-bottom:170px}
 .intro-screen .sign{margin-bottom:0}
 @media (max-width:680px){.intro-screen{padding:70px 0 120px}}
+
+/* ---------- 상담 신청 폼 (확장) ---------- */
+form.card .hp{position:absolute; left:-9999px; width:1px; height:1px; opacity:0}
+form.card fieldset.fs{border:0; padding:0; margin:0 0 14px; min-width:0}
+form.card fieldset.fs legend{font-size:13.5px; font-weight:600; color:var(--ink); padding:0; margin-bottom:8px}
+form.card fieldset.fs legend .req,.sub-t .req{color:var(--sand)}
+.opts{display:flex; gap:10px; flex-wrap:wrap}
+.opt{cursor:pointer; position:relative}
+.opt input{position:absolute; left:0; top:0; width:1px; height:1px; opacity:0; pointer-events:none}
+.opt span{display:inline-flex; align-items:center; height:44px; padding:0 22px; border:1px solid var(--line); border-radius:999px; background:var(--ivory); color:var(--ink); font-size:15px; font-weight:500; transition:.2s}
+.opt:hover span{border-color:var(--sand)}
+.opt input:checked + span{background:var(--deep); border-color:var(--deep); color:#fff}
+.opt input:focus-visible + span{box-shadow:0 0 0 3px rgba(196,160,88,.35)}
+.field .hint{color:#8E8B86; font-size:12.5px; line-height:1.55}
+.field[hidden]{display:none}
+.form-done{margin-top:18px; padding:18px 20px; border-radius:12px; background:var(--sand-soft); border:1px solid var(--gold); color:var(--deep); display:grid; gap:4px; font-size:14.5px}
+.form-done b{font-family:var(--serif); font-size:18px}
+.form-done span{color:var(--muted)}
+.form-done a{color:var(--gold-deep); font-weight:600}
+form.card .btn:disabled{opacity:.6; cursor:default}
+.form-done[hidden]{display:none}
+
+/* ---------- 오시는 길 약도 ---------- */
+.route{margin:0; background:var(--paper); border:1px solid var(--line); border-radius:var(--r); padding:18px 18px 22px; display:flex; flex-direction:column; gap:14px}
+.route svg{width:100%; height:auto; border-radius:10px; display:block}
+.route-steps{margin:0; padding:0 4px 0 22px; display:grid; gap:6px; font-size:15px; color:var(--text)}
+.route-steps li::marker{color:var(--gold-deep); font-weight:700}
+.route-note{margin:0; padding:0 4px; font-size:12.5px; color:#8E8B86; line-height:1.6}
+
+/* ---------- 오시는 길 지도 임베드 ---------- */
+.map-embed{border-radius:var(--r); overflow:hidden; border:1px solid var(--line); background:var(--sand-soft); min-height:420px; display:flex}
+.map-embed iframe{border:0; width:100%; min-height:420px; flex:1; display:block}
+@media (max-width:900px){.map-embed,.map-embed iframe{min-height:340px}}
+.map-embed .root_daum_roughmap{width:100%!important; max-width:100%; border:0!important}
+.map-embed .root_daum_roughmap .wrap_map{width:100%!important}
