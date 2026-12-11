@@ -324,9 +324,14 @@ form.card .btn{width:100%}
 .intro-screen .prose p{margin:0 0 18px}
 .intro-screen .sign{margin-top:34px; text-align:right; font-family:var(--serif); color:var(--deep)}
 .intro-screen .sign b{font-size:20px}
-@media (max-width:900px){.member2{grid-template-columns:1fr; gap:40px}.member2 .portrait{position:relative; top:0}}
+@media (max-width:900px){.member2{grid-template-columns:minmax(220px,.75fr) 1.25fr; gap:36px}.member2 .portrait{top:100px}.member2 .portrait.photo figcaption{padding:60px 20px 22px}.member2 .portrait b{font-size:22px}}
+@media (max-width:680px){.member2{grid-template-columns:1fr; gap:32px}.member2 .portrait{position:relative; top:0; width:100%; max-width:300px; margin:0 auto}.member2 .portrait b{font-size:24px}}
 .intro-screen{min-height:0}
 .intro-screen .intro-title{font-size:clamp(30px,4.4vw,48px); font-weight:800; margin:6px 0 44px}
 .intro-screen .prose .hello{font-family:var(--serif); font-size:20px; font-weight:600; color:var(--deep); line-height:1.8}
 .intro-screen .prose h3{font-size:clamp(20px,2.4vw,25px); font-weight:800; color:var(--deep); margin:48px 0 16px; padding-left:14px; border-left:3px solid var(--gold)}
 .intro-screen .prose p{line-height:1.95}
+
+.intro-screen{padding-bottom:170px}
+.intro-screen .sign{margin-bottom:0}
+@media (max-width:680px){.intro-screen{padding:70px 0 120px}}
